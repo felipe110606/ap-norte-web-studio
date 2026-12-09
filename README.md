@@ -31,7 +31,8 @@ Abra http://localhost:8000/ no navegador.
 ## Estrutura
 
 - index.html e style.css: website institucional
-- img/: logo e imagens do portfólio
+- img/: logo, imagens do portfólio e imagem de compartilhamento (og.jpg)
+- robots.txt e sitemap.xml: orientações para buscadores (as demonstrações usam noindex)
 - demos/barbearia/: demonstração de agendamento
 - demos/hamburgueria/: demonstração de cardápio e carrinho
 
@@ -42,3 +43,16 @@ Abra http://localhost:8000/ no navegador.
 - [Perfil do fundador](https://github.com/felipe110606)
 
 Projeto independente em evolução.
+
+## Testes de regressão
+
+Com Node.js instalado, execute:
+
+```bash
+node tests/regression.cjs
+```
+
+Os testes validam a lógica dos scripts em um DOM simulado, sem instalar pacotes.
+A conferência de layout, teclado, toque e acessibilidade deve ser feita em navegador.
+
+Consulte o [histórico de versões](CHANGELOG.md).

@@ -1,9 +1,132 @@
-<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Brasa 011 | Smash & Burgers</title><meta name="description" content="Brasa 011, hamburgueria demonstrativa da AP Norte Web Studio."><link rel="stylesheet" href="style.css"><script defer src="script.js"></script></head><body>
-<div class="demo">DEMONSTRAÇÃO DE WEBSITE • AP NORTE WEB STUDIO</div>
-<header><a class="logo" href="#inicio"><span class="flame">✳</span><span>BRASA <b>011</b><small>SMASH & BURGERS</small></span></a><nav aria-label="Menu principal"><a href="#cardapio">Cardápio</a><a href="#sobre">Nossa brasa</a><a href="#contato">Contato</a></nav><button id="cart-open" class="cart-button">Pedido <span id="count">0</span></button></header>
-<main id="inicio"><section class="hero"><div class="hero-copy"><div class="kicker">FEITO NA CHAPA. SEM MISÉRIA.</div><h1>NA BRASA,<br>NO <em>CAPRICHO.</em></h1><p>Pão tostado, carne na chapa, queijo derretido e sabor de verdade. A rua de São Paulo em cada mordida.</p><a class="button" href="#cardapio">Explorar cardápio</a><div class="hero-footer">SMASH ARTESANAL <span>✳</span> SABOR INTENSO</div></div></section>
-<section id="cardapio" class="section"><div class="section-top"><div><div class="kicker">O QUE TÁ NA CHAPA</div><h2>Cardápio <em>Brasa.</em></h2></div><p>Escolha seus favoritos e simule o pedido. Todos os valores e itens são ilustrativos.</p></div><div class="filters" role="group" aria-label="Filtrar cardápio"><button data-filter="all" aria-pressed="true">Todos</button><button data-filter="burger" aria-pressed="false">Burgers</button><button data-filter="side" aria-pressed="false">Acompanhamentos</button><button data-filter="drink" aria-pressed="false">Bebidas</button></div><div id="menu" class="menu" aria-live="polite"></div></section>
-<section id="sobre" class="story"><div><div class="kicker">DNA PAULISTANO</div><h2>Menos conversa.<br>Mais <em>sabor.</em></h2><p>Inspirada nas hamburguerias de bairro de São Paulo, a Brasa 011 é um conceito que valoriza ingredientes simples, combinações generosas e um atendimento direto ao ponto.</p><a class="button" href="#cardapio">Montar meu pedido</a></div><div class="story-art" role="img" aria-label="Hambúrguer artesanal e batatas fritas"></div></section>
-<section id="contato" class="section contact"><div><div class="kicker">BORA MATAR A FOME?</div><h2>Encontre a Brasa.</h2><p>São Paulo — Zona Norte</p><p>Localização e horários fictícios para demonstração.</p></div><div class="hours"><h3>Horário ilustrativo</h3><p><span>Terça a quinta</span><strong>18h – 22h</strong></p><p><span>Sexta e sábado</span><strong>18h – 23h</strong></p><p><span>Domingo</span><strong>18h – 22h</strong></p></div></section></main>
-<footer><a class="logo" href="#inicio">✳ BRASA <b>011</b></a><p>Projeto fictício • Desenvolvido por <strong>AP Norte Web Studio</strong></p><a href="#inicio">Voltar ao início</a><a href="../../" style="text-decoration:underline">Voltar à AP Norte</a></footer>
-<dialog id="cart"><div class="cart-top"><div><div class="kicker">SEU PEDIDO</div><h2>Sacola</h2></div><button id="close" aria-label="Fechar sacola">×</button></div><p>Simulação de pedido — nenhum pagamento ou entrega real.</p><div id="cart-items"></div><div class="total"><span>Subtotal</span><strong id="total">R$ 0,00</strong></div><form id="order"><label>Como prefere receber?<select name="mode" required><option>Retirada no balcão</option><option>Entrega (simulação)</option></select></label><button id="checkout" class="button" type="submit">Simular pedido</button></form><p id="order-result" role="status" hidden></p></dialog><div class="toast" id="toast" role="status" hidden></div></body></html>
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="robots" content="noindex" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Brasa 011 | Smash & Burgers</title>
+    <meta
+      name="description"
+      content="Brasa 011, hamburgueria demonstrativa da AP Norte Web Studio."
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="script.js"></script>
+  </head>
+  <body>
+    <div class="demo">DEMONSTRAÇÃO DE WEBSITE • AP NORTE WEB STUDIO</div>
+    <header>
+      <a class="logo" href="#inicio"
+        ><span class="flame">✳</span
+        ><span>BRASA <b>011</b><small>SMASH & BURGERS</small></span></a
+      >
+      <nav aria-label="Menu principal">
+        <a href="#cardapio">Cardápio</a><a href="#sobre">Nossa brasa</a
+        ><a href="#contato">Contato</a>
+      </nav>
+      <button id="cart-open" class="cart-button">
+        Pedido <span id="count">0</span>
+      </button>
+    </header>
+    <main id="inicio">
+      <section class="hero">
+        <div class="hero-copy">
+          <div class="kicker">FEITO NA CHAPA. SEM MISÉRIA.</div>
+          <h1>NA BRASA,<br />NO <em>CAPRICHO.</em></h1>
+          <p>
+            Pão tostado, carne na chapa, queijo derretido e sabor de verdade. A
+            rua de São Paulo em cada mordida.
+          </p>
+          <a class="button" href="#cardapio">Explorar cardápio</a>
+          <div class="hero-footer">
+            SMASH ARTESANAL <span>✳</span> SABOR INTENSO
+          </div>
+        </div>
+      </section>
+      <section id="cardapio" class="section">
+        <div class="section-top">
+          <div>
+            <div class="kicker">O QUE TÁ NA CHAPA</div>
+            <h2>Cardápio <em>Brasa.</em></h2>
+          </div>
+          <p>
+            Escolha seus favoritos e simule o pedido. Todos os valores e itens
+            são ilustrativos.
+          </p>
+        </div>
+        <div class="filters" role="group" aria-label="Filtrar cardápio">
+          <button data-filter="all" aria-pressed="true">Todos</button
+          ><button data-filter="burger" aria-pressed="false">Burgers</button
+          ><button data-filter="side" aria-pressed="false">
+            Acompanhamentos</button
+          ><button data-filter="drink" aria-pressed="false">Bebidas</button>
+        </div>
+        <div id="menu" class="menu" aria-live="polite"></div>
+      </section>
+      <section id="sobre" class="story">
+        <div>
+          <div class="kicker">DNA PAULISTANO</div>
+          <h2>Menos conversa.<br />Mais <em>sabor.</em></h2>
+          <p>
+            Inspirada nas hamburguerias de bairro de São Paulo, a Brasa 011 é um
+            conceito que valoriza ingredientes simples, combinações generosas e
+            um atendimento direto ao ponto.
+          </p>
+          <a class="button" href="#cardapio">Montar meu pedido</a>
+        </div>
+        <div
+          class="story-art"
+          role="img"
+          aria-label="Hambúrguer artesanal e batatas fritas"
+        ></div>
+      </section>
+      <section id="contato" class="section contact">
+        <div>
+          <div class="kicker">BORA MATAR A FOME?</div>
+          <h2>Encontre a Brasa.</h2>
+          <p>São Paulo — Zona Norte</p>
+          <p>Localização e horários fictícios para demonstração.</p>
+        </div>
+        <div class="hours">
+          <h3>Horário ilustrativo</h3>
+          <p><span>Terça a quinta</span><strong>18h – 22h</strong></p>
+          <p><span>Sexta e sábado</span><strong>18h – 23h</strong></p>
+          <p><span>Domingo</span><strong>18h – 22h</strong></p>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <a class="logo" href="#inicio">✳ BRASA <b>011</b></a>
+      <p>
+        Projeto fictício • Desenvolvido por <strong>AP Norte Web Studio</strong>
+      </p>
+      <a href="#inicio">Voltar ao início</a
+      ><a href="../../" style="text-decoration: underline">Voltar à AP Norte</a>
+    </footer>
+    <dialog id="cart">
+      <div class="cart-top">
+        <div>
+          <div class="kicker">SEU PEDIDO</div>
+          <h2>Sacola</h2>
+        </div>
+        <button id="close" aria-label="Fechar sacola">×</button>
+      </div>
+      <p>Simulação de pedido — nenhum pagamento ou entrega real.</p>
+      <div id="cart-items"></div>
+      <div class="total">
+        <span>Subtotal</span><strong id="total">R$ 0,00</strong>
+      </div>
+      <form id="order">
+        <label
+          >Como prefere receber?<select name="mode" required>
+            <option>Retirada no balcão</option>
+            <option>Entrega (simulação)</option>
+          </select></label
+        ><button id="checkout" class="button" type="submit">
+          Simular pedido
+        </button>
+      </form>
+      <p id="order-result" role="status" hidden></p>
+    </dialog>
+    <div class="toast" id="toast" role="status" hidden></div>
+  </body>
+</html>
