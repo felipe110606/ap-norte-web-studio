@@ -1,87 +1,316 @@
 <!doctype html>
 <html lang="pt-BR">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>AP Norte Web Studio | Sites para pequenos negócios</title>
-  <meta name="description" content="Criação de sites profissionais, cardápios digitais e páginas para comércios locais. Atendimento direto em São Paulo. Solicite um orçamento.">
-  <meta name="theme-color" content="#101c2c">
-  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="style.css">
-</head>
-<body>
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand" href="#inicio" aria-label="AP Norte Web Studio, início">
-        <img src="img/logo.svg" alt="" width="44" height="44">
-        <span>AP NORTE<small>WEB STUDIO</small></span>
-      </a>
-      <nav aria-label="Menu principal">
-        <a href="#servicos">Serviços</a>
-        <a href="#portfolio">Portfólio</a>
-        <a href="#sobre">Sobre</a>
-      </nav>
-      <a class="button header-button" href="#contato">Contato</a>
-    </div>
-  </header>
-  <main id="inicio">
-    <section class="hero">
-      <div class="container hero-inner">
-        <div>
-          <p class="eyebrow">DESENVOLVIMENTO WEB · SÃO PAULO</p>
-          <h1>Seu negócio, <span>presente na internet.</span></h1>
-          <p class="lead">Criamos sites profissionais para pequenos negócios. Um jeito simples de apresentar seu comércio, seus serviços e facilitar o contato com seus clientes.</p>
-          <div class="actions">
-            <a class="button" href="https://wa.me/5511988192904?text=Ol%C3%A1%21%20Gostaria%20de%20um%20or%C3%A7amento%20para%20meu%20neg%C3%B3cio." target="_blank" rel="noopener">Solicitar orçamento</a>
-            <a class="secondary" href="#portfolio">Ver nossos projetos</a>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>
+      Sites para comércios da Zona Norte de SP | AP Norte Web Studio
+    </title>
+    <meta
+      name="description"
+      content="Sites profissionais, cardápios digitais e landing pages para pequenos negócios da Zona Norte de São Paulo. Peça um orçamento pelo WhatsApp."
+    />
+    <link rel="canonical" href="https://apnorteweb.netlify.app/" />
+    <meta name="theme-color" content="#101c2c" />
+    <link rel="icon" href="img/logo.svg" type="image/svg+xml" />
+
+    <!-- Compartilhamento (WhatsApp, Instagram, Facebook, LinkedIn) -->
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:site_name" content="AP Norte Web Studio" />
+    <meta
+      property="og:title"
+      content="Sites para comércios da Zona Norte de SP | AP Norte Web Studio"
+    />
+    <meta
+      property="og:description"
+      content="Sites profissionais, cardápios digitais e landing pages para pequenos negócios da Zona Norte de São Paulo."
+    />
+    <meta property="og:url" content="https://apnorteweb.netlify.app/" />
+    <meta
+      property="og:image"
+      content="https://apnorteweb.netlify.app/img/og.jpg"
+    />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="AP Norte Web Studio: sites para pequenos negócios da Zona Norte de São Paulo"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <!-- Dados estruturados para o Google (negócio com área de atuação, sem endereço fixo) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "ProfessionalService",
+        "name": "AP Norte Web Studio",
+        "url": "https://apnorteweb.netlify.app/",
+        "image": "https://apnorteweb.netlify.app/img/og.jpg",
+        "description": "Criação de sites profissionais, cardápios digitais e landing pages para pequenos negócios da Zona Norte de São Paulo.",
+        "telephone": "+5511988192904",
+        "email": "apnorteweb@gmail.com",
+        "areaServed": {
+          "@type": "AdministrativeArea",
+          "name": "Zona Norte de São Paulo"
+        },
+        "founder": {
+          "@type": "Person",
+          "name": "Felipe Gabriel Andrade Peixoto",
+          "sameAs": "https://github.com/felipe110606"
+        },
+        "sameAs": [
+          "https://www.instagram.com/ap_norteweb/"
+        ]
+      }
+    </script>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a
+          class="brand"
+          href="#inicio"
+          aria-label="AP Norte Web Studio, início"
+        >
+          <img src="img/logo.svg" alt="" width="44" height="44" />
+          <span>AP NORTE<small>WEB STUDIO</small></span>
+        </a>
+        <nav aria-label="Menu principal">
+          <a href="#servicos">Serviços</a>
+          <a href="#portfolio">Portfólio</a>
+          <a href="#sobre">Sobre</a>
+        </nav>
+        <a class="button header-button" href="#contato">Contato</a>
+      </div>
+    </header>
+    <main id="inicio">
+      <section class="hero">
+        <div class="container hero-inner">
+          <div>
+            <p class="eyebrow">DESENVOLVIMENTO WEB · ZONA NORTE DE SP</p>
+            <h1>Seu negócio, <span>presente na internet.</span></h1>
+            <p class="lead">
+              Criamos sites profissionais para pequenos negócios. Um jeito
+              simples de apresentar seu comércio, seus serviços e facilitar o
+              contato com seus clientes.
+            </p>
+            <div class="actions">
+              <a
+                class="button"
+                href="https://wa.me/5511988192904?text=Ol%C3%A1%21%20Gostaria%20de%20um%20or%C3%A7amento%20para%20meu%20neg%C3%B3cio."
+                target="_blank"
+                rel="noopener"
+                >Solicitar orçamento</a
+              >
+              <a class="secondary" href="#portfolio">Ver nossos projetos</a>
+            </div>
+          </div>
+          <div class="hero-note">
+            <span class="note-heading">O essencial, bem feito.</span>
+            <ul>
+              <li>Sites adaptados para celular</li>
+              <li>Identidade visual do seu negócio</li>
+              <li>Contato direto pelo WhatsApp</li>
+              <li>Projeto sob medida e preço acessível</li>
+            </ul>
           </div>
         </div>
-        <div class="hero-note">
-          <span class="note-heading">O essencial, bem feito.</span>
-          <ul>
-            <li>Sites adaptados para celular</li>
-            <li>Identidade visual do seu negócio</li>
-            <li>Contato direto pelo WhatsApp</li>
-            <li>Projeto sob medida e preço acessível</li>
-          </ul>
+      </section>
+      <section class="section container" id="servicos">
+        <div class="section-heading">
+          <p class="eyebrow">O QUE FAZEMOS</p>
+          <h2>Serviços</h2>
+          <p>Escolha o formato que faz sentido para o seu negócio.</p>
         </div>
-      </div>
-    </section>
-    <section class="section container" id="servicos">
-      <div class="section-heading"><p class="eyebrow">O QUE FAZEMOS</p><h2>Serviços</h2><p>Escolha o formato que faz sentido para o seu negócio.</p></div>
-      <div class="services">
-        <article><h3>Site institucional</h3><p>Apresente sua empresa, serviços, horários e informações de contato em um só lugar.</p></article>
-        <article><h3>Landing page</h3><p>Uma página objetiva para divulgar um serviço, produto ou promoção e receber novos contatos.</p></article>
-        <article><h3>Cardápio e catálogo digital</h3><p>Mostre produtos, preços e opções de forma organizada, com acesso fácil pelo celular.</p></article>
-        <article><h3>Agendamento e recursos personalizados</h3><p>Formulários, integração com WhatsApp e funcionalidades de acordo com a necessidade do projeto.</p></article>
-      </div>
-      <p class="pricing-note">Valores definidos conforme o projeto. Converse conosco para receber um orçamento sem compromisso.</p>
-    </section>
-    <section class="portfolio-section" id="portfolio">
-      <div class="container section">
-        <div class="section-heading"><p class="eyebrow">PORTFÓLIO</p><h2>Conheça nossos projetos</h2><p>Dois exemplos interativos para mostrar como seu negócio pode funcionar online. As marcas são fictícias.</p></div>
-        <div class="projects">
-          <article class="project">
-            <a class="project-image" href="demos/barbearia/"><img src="img/barbearia.jpg" alt="Captura do website Linha Norte Barbearia" width="1440" height="800" loading="lazy"></a>
-            <div class="project-copy"><p class="project-label">DEMONSTRAÇÃO · BARBEARIA</p><h3>Linha Norte Barbearia</h3><p>Site com serviços, valores e simulação de agendamento online.</p><a class="secondary" href="demos/barbearia/">Testar demonstração</a></div>
+        <div class="services">
+          <article>
+            <h3>Site institucional</h3>
+            <p>
+              Apresente sua empresa, serviços, horários e informações de contato
+              em um só lugar.
+            </p>
           </article>
-          <article class="project">
-            <a class="project-image" href="demos/hamburgueria/"><img src="img/hamburgueria.jpg" alt="Captura do website Brasa 011 Hamburgueria" width="1440" height="800" loading="lazy"></a>
-            <div class="project-copy"><p class="project-label">DEMONSTRAÇÃO · HAMBURGUERIA</p><h3>Brasa 011 Hamburgueria</h3><p>Cardápio com filtros, carrinho e simulação de pedidos.</p><a class="secondary" href="demos/hamburgueria/">Testar demonstração</a></div>
+          <article>
+            <h3>Landing page</h3>
+            <p>
+              Uma página objetiva para divulgar um serviço, produto ou promoção
+              e receber novos contatos.
+            </p>
+          </article>
+          <article>
+            <h3>Cardápio e catálogo digital</h3>
+            <p>
+              Mostre produtos, preços e opções de forma organizada, com acesso
+              fácil pelo celular.
+            </p>
+          </article>
+          <article>
+            <h3>Agendamento e recursos personalizados</h3>
+            <p>
+              Formulários, integração com WhatsApp e funcionalidades de acordo
+              com a necessidade do projeto.
+            </p>
           </article>
         </div>
+        <p class="pricing-note">
+          Valores definidos conforme o projeto. Converse conosco para receber um
+          orçamento sem compromisso.
+        </p>
+      </section>
+      <section class="portfolio-section" id="portfolio">
+        <div class="container section">
+          <div class="section-heading">
+            <p class="eyebrow">PORTFÓLIO</p>
+            <h2>Conheça nossos projetos</h2>
+            <p>
+              Dois exemplos interativos para mostrar como seu negócio pode
+              funcionar online. As marcas são fictícias.
+            </p>
+          </div>
+          <div class="projects">
+            <article class="project">
+              <a class="project-image" href="demos/barbearia/"
+                ><img
+                  src="img/barbearia.jpg"
+                  alt="Captura do website Linha Norte Barbearia"
+                  width="1440"
+                  height="800"
+                  loading="lazy"
+              /></a>
+              <div class="project-copy">
+                <p class="project-label">DEMONSTRAÇÃO · BARBEARIA</p>
+                <h3>Linha Norte Barbearia</h3>
+                <p>
+                  Site com serviços, valores e simulação de agendamento online.
+                </p>
+                <a class="secondary" href="demos/barbearia/"
+                  >Testar demonstração</a
+                >
+              </div>
+            </article>
+            <article class="project">
+              <a class="project-image" href="demos/hamburgueria/"
+                ><img
+                  src="img/hamburgueria.jpg"
+                  alt="Captura do website Brasa 011 Hamburgueria"
+                  width="1440"
+                  height="800"
+                  loading="lazy"
+              /></a>
+              <div class="project-copy">
+                <p class="project-label">DEMONSTRAÇÃO · HAMBURGUERIA</p>
+                <h3>Brasa 011 Hamburgueria</h3>
+                <p>Cardápio com filtros, carrinho e simulação de pedidos.</p>
+                <a class="secondary" href="demos/hamburgueria/"
+                  >Testar demonstração</a
+                >
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section class="section container" id="sobre">
+        <div class="about">
+          <div>
+            <p class="eyebrow">QUEM SOMOS</p>
+            <h2>Uma parceria próxima do seu negócio.</h2>
+          </div>
+          <div>
+            <p>
+              A AP Norte Web Studio nasceu para facilitar o acesso de pequenos
+              empreendedores a soluções digitais. Nosso foco é entregar sites
+              úteis, organizados e acessíveis, sem complicação. Atendimento
+              voltado a comerciantes e empreendedores da Zona Norte de São
+              Paulo.
+            </p>
+            <p>
+              Sou Felipe Gabriel Andrade Peixoto, fundador do projeto e
+              estudante de Análise e Desenvolvimento de Sistemas na UNINOVE.
+              Atuo no desenvolvimento dos projetos e no atendimento direto.
+            </p>
+            <a
+              class="text-link"
+              href="https://github.com/felipe110606"
+              target="_blank"
+              rel="noopener"
+              >Conheça meu GitHub</a
+            >
+          </div>
+        </div>
+        <div class="process">
+          <h3>Como funciona</h3>
+          <ol>
+            <li>
+              <strong>Conversa</strong
+              ><span>Entendemos o que você precisa.</span>
+            </li>
+            <li>
+              <strong>Proposta</strong
+              ><span>Definimos o projeto e o valor.</span>
+            </li>
+            <li>
+              <strong>Desenvolvimento</strong
+              ><span>Você acompanha e aprova o site.</span>
+            </li>
+            <li>
+              <strong>Entrega</strong
+              ><span>Seu site pronto para divulgar.</span>
+            </li>
+          </ol>
+        </div>
+      </section>
+      <section class="contact-section" id="contato">
+        <div class="container contact-inner">
+          <div>
+            <p class="eyebrow">VAMOS CONVERSAR</p>
+            <h2>Vamos colocar seu negócio online?</h2>
+            <p>
+              Conte um pouco sobre sua empresa e o que você gostaria de
+              desenvolver.
+            </p>
+            <a
+              class="button"
+              href="https://wa.me/5511988192904?text=Ol%C3%A1%21%20Gostaria%20de%20conversar%20sobre%20um%20site."
+              target="_blank"
+              rel="noopener"
+              >Chamar no WhatsApp</a
+            >
+          </div>
+          <address>
+            <span>WhatsApp</span><a href="tel:+5511988192904">(11) 98819-2904</a
+            ><span>E-mail</span
+            ><a href="mailto:apnorteweb@gmail.com">apnorteweb@gmail.com</a
+            ><span>Instagram</span
+            ><a
+              href="https://www.instagram.com/ap_norteweb/"
+              target="_blank"
+              rel="noopener"
+              >@ap_norteweb</a
+            ><span>GitHub</span
+            ><a
+              href="https://github.com/felipe110606"
+              target="_blank"
+              rel="noopener"
+              >felipe110606</a
+            >
+          </address>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="container footer-inner">
+        <a class="brand" href="#inicio"
+          ><img src="img/logo.svg" alt="" width="36" height="36" /><span
+            >AP NORTE<small>WEB STUDIO</small></span
+          ></a
+        >
+        <p>
+          © 2026 AP Norte Web Studio · Tecnologia acessível para o seu negócio.
+        </p>
+        <a href="#inicio">Voltar ao início</a>
       </div>
-    </section>
-    <section class="section container" id="sobre">
-      <div class="about"><div><p class="eyebrow">QUEM SOMOS</p><h2>Uma parceria próxima do seu negócio.</h2></div>
-      <div><p>A AP Norte Web Studio nasceu para facilitar o acesso de pequenos empreendedores a soluções digitais. Nosso foco é entregar sites úteis, organizados e acessíveis, sem complicação.</p><p>Sou Felipe Gabriel Andrade Peixoto, fundador do projeto e estudante de Análise e Desenvolvimento de Sistemas na UNINOVE. Atuo no desenvolvimento dos projetos e no atendimento direto.</p><a class="text-link" href="https://github.com/felipe110606" target="_blank" rel="noopener">Conheça meu GitHub</a></div></div>
-      <div class="process"><h3>Como funciona</h3><ol><li><strong>Conversa</strong><span>Entendemos o que você precisa.</span></li><li><strong>Proposta</strong><span>Definimos o projeto e o valor.</span></li><li><strong>Desenvolvimento</strong><span>Você acompanha e aprova o site.</span></li><li><strong>Entrega</strong><span>Seu site pronto para divulgar.</span></li></ol></div>
-    </section>
-    <section class="contact-section" id="contato"><div class="container contact-inner">
-      <div><p class="eyebrow">VAMOS CONVERSAR</p><h2>Vamos colocar seu negócio online?</h2><p>Conte um pouco sobre sua empresa e o que você gostaria de desenvolver.</p><a class="button" href="https://wa.me/5511988192904?text=Ol%C3%A1%21%20Gostaria%20de%20conversar%20sobre%20um%20site." target="_blank" rel="noopener">Chamar no WhatsApp</a></div>
-      <address><span>WhatsApp</span><a href="tel:+5511988192904">(11) 98819-2904</a><span>E-mail</span><a href="mailto:apnorteweb@gmail.com">apnorteweb@gmail.com</a><span>Instagram</span><a href="https://www.instagram.com/ap_norteweb/" target="_blank" rel="noopener">@ap_norteweb</a><span>GitHub</span><a href="https://github.com/felipe110606" target="_blank" rel="noopener">felipe110606</a></address>
-    </div></section>
-  </main>
-  <footer><div class="container footer-inner"><a class="brand" href="#inicio"><img src="img/logo.svg" alt="" width="36" height="36"><span>AP NORTE<small>WEB STUDIO</small></span></a><p>© 2026 AP Norte Web Studio · Tecnologia acessível para o seu negócio.</p><a href="#inicio">Voltar ao início</a></div></footer>
-</body>
+    </footer>
+  </body>
 </html>
